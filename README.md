@@ -1,4 +1,4 @@
-# Excel Works
+# Excel Assignments
 
 ## About This Repository
 This repository contains my Excel practice works, assignments, and projects completed during my Data Analytics learning journey.
@@ -12,8 +12,7 @@ This repository contains my Excel practice works, assignments, and projects comp
 |---|---|---|
 | 1 | VLOOKUP Practice | Practicing data lookup functions |
 | 2 | Data Cleaning | Cleaning and organizing datasets |
-| 3 | Retail Sales Dashboard | Analyzing and visualizing sales data |
-| 4 | Online Retail Sales Analysis | Excel-based sales analysis |
+
 
 
 
